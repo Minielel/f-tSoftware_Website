@@ -1,0 +1,11 @@
+Fernwartung vorbereiten | f&t Software GmbH
+
+1. Einen Termin mit dem Support vereinbaren.
+2. Auf der Website „Fernwartung“ öffnen.
+3. „FastViewer herunterladen“ wählen und FastClientft.exe speichern.
+4. Nicht benötigte vertrauliche Dokumente und Anwendungen schließen.
+5. Das Programm starten und die Sitzung nach Absprache freigeben.
+6. Den Ablauf gemeinsam mit dem Support verfolgen.
+7. Nach der Unterstützung Sitzung und Fernwartungsprogramm beenden.
+
+Keine Passwörter per E-Mail übermitteln.

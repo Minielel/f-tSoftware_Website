@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+# Enable only for direct TLS termination and after testing the certificate.
+# RewriteEngine On
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^ https://REPLACE_WITH_CANONICAL_DOMAIN%{REQUEST_URI} [R=302,L]

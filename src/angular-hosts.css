@@ -1,0 +1,5 @@
+/* Angular hosts do not introduce layout boxes. */
+app-root,
+app-content-page {
+  display: contents;
+}

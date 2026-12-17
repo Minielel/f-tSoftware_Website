@@ -1,0 +1,44 @@
+/* Additional form controls use the approved theme's existing colors and spacing. */
+.inquiry-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+.inquiry-form input,
+.inquiry-form textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 10px;
+  margin-top: 6px;
+}
+.inquiry-form textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+.inquiry-form input:focus-visible,
+.inquiry-form textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+.inquiry-form .grid2 {
+  gap: 0 26px;
+}
+button.button {
+  font-family: inherit;
+  cursor: pointer;
+}
+.form-status {
+  margin-top: 16px;
+}
+@media print {
+  .inquiry-form .actions,
+  .form-status {
+    display: none;
+  }
+}

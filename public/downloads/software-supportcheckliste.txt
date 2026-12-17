@@ -1,0 +1,14 @@
+Software-Supportcheckliste | f&t Software GmbH
+
+Kontakt: support@manager-sql.de
+Zentrale: 05251 68878-0
+
+1. Name, Unternehmen und Rückrufmöglichkeit
+2. MANAGER-SQL-Version und betroffenes Modul
+3. Ausgeführter Arbeitsschritt und erwartetes Ergebnis
+4. Wortlaut der Fehlermeldung und Zeitpunkt
+5. Anzahl betroffener Arbeitsplätze
+6. Vorausgegangene Änderungen und bereits geprüfte Punkte
+
+Bitte keine Passwörter oder vertrauliche Kundendaten übermitteln.
+Bei Screenshots nur die für die Anfrage erforderlichen Informationen aufnehmen.

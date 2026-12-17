@@ -1,0 +1,32 @@
+import { Routes } from '@angular/router';
+
+export const routes: Routes = [
+  {path:"",title:"Hardware und Software | f&t",loadComponent:()=>import('../pages/hardware/selection.component').then(page=>page.HardwareSelectionComponent)},
+  {path:"impressum.html",title:"Hardware · Impressum | f&t",loadComponent:()=>import('../pages/hardware/impressum.component').then(page=>page.HardwareImpressumComponent)},
+  {path:"start.html",title:"Hardware · Start | f&t",loadComponent:()=>import('../pages/hardware/index.component').then(page=>page.HardwareIndexComponent)},
+  {path:"support.html",title:"Hardware · Support | f&t",loadComponent:()=>import('../pages/hardware/support.component').then(page=>page.HardwareSupportComponent)},
+  {path:"index.html",redirectTo:"",pathMatch:'full'},
+  {path:"start",redirectTo:"start.html",pathMatch:'full'},
+  {path:"support",redirectTo:"support.html",pathMatch:'full'},
+  {path:"fernwartung",redirectTo:"/support.html#fernwartung",pathMatch:'full'},
+  {path:"impressum",redirectTo:"impressum.html",pathMatch:'full'},
+  {path:"support-hardware",redirectTo:"support.html",pathMatch:'full'},
+  {path:"datenschutz.html",redirectTo:"/impressum.html#datenschutz",pathMatch:'full'},
+  {path:"datenschutz",redirectTo:"/impressum.html#datenschutz",pathMatch:'full'},
+  {path:"anfrage-vorbereiten.html",redirectTo:"/support.html#anfrage-vorbereiten",pathMatch:'full'},
+  {path:"anfrage-vorbereiten",redirectTo:"/support.html#anfrage-vorbereiten",pathMatch:'full'},
+  {path:"faq.html",redirectTo:"/support.html#faq",pathMatch:'full'},
+  {path:"faq",redirectTo:"/support.html#faq",pathMatch:'full'},
+  {path:"kontakt.html",redirectTo:"/start.html#kontakt",pathMatch:'full'},
+  {path:"kontakt",redirectTo:"/start.html#kontakt",pathMatch:'full'},
+  {path:"dokumentation.html",redirectTo:"/support.html#dokumentation",pathMatch:'full'},
+  {path:"dokumentation",redirectTo:"/support.html#dokumentation",pathMatch:'full'},
+  {path:"downloads.html",redirectTo:"/support.html#downloads",pathMatch:'full'},
+  {path:"downloads",redirectTo:"/support.html#downloads",pathMatch:'full'},
+  {path:"unternehmen.html",redirectTo:"/start.html#unternehmen",pathMatch:'full'},
+  {path:"unternehmen",redirectTo:"/start.html#unternehmen",pathMatch:'full'},
+  {path:"leistungen.html",redirectTo:"/start.html#leistungen",pathMatch:'full'},
+  {path:"leistungen",redirectTo:"/start.html#leistungen",pathMatch:'full'},
+  {path:"fernwartung.html",redirectTo:"/support.html#fernwartung",pathMatch:'full'},
+  {path:'**',title:'Seite nicht gefunden | f&t',loadComponent:()=>import('../site/not-found.component').then(page=>page.NotFoundComponent)}
+];

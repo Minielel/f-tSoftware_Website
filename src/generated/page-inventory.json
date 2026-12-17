@@ -1,0 +1,58 @@
+[
+  {
+    "area": "hardware",
+    "route": "",
+    "source": "index.html",
+    "title": "Hardware und Software | f&t",
+    "sha256": "69b21ba3ec2ad9e4a87ce5e051f18f8d43cb7fe986b95fdeaf42599aa3ae9135"
+  },
+  {
+    "area": "hardware",
+    "route": "impressum.html",
+    "source": "hardware/impressum.html",
+    "title": "Hardware · Impressum | f&t",
+    "sha256": "6b49681eb1a35d5d79e1a0e6dd9b742737a562a420355ebe2195b10953240163"
+  },
+  {
+    "area": "hardware",
+    "route": "start.html",
+    "source": "hardware/index.html",
+    "title": "Hardware · Start | f&t",
+    "sha256": "556314b703256eab213991f2d0eebe1d82754ae0cc4f37a43055e775a9b34b29"
+  },
+  {
+    "area": "hardware",
+    "route": "support.html",
+    "source": "hardware/support.html",
+    "title": "Hardware · Support | f&t",
+    "sha256": "3ccf73d24bf676247453fd5c8d65323e9418357dadb77e2000120d1f22a72e1e"
+  },
+  {
+    "area": "software",
+    "route": "fernwartung.html",
+    "source": "software/fernwartung.html",
+    "title": "Software · Fernwartung | f&t",
+    "sha256": "c66750868b34b2ed4517a042b97ae190c0259926ae87844d7187660657a77414"
+  },
+  {
+    "area": "software",
+    "route": "impressum.html",
+    "source": "software/impressum.html",
+    "title": "Software · Impressum | f&t",
+    "sha256": "2e0285d0f948519eb431ee6a575450ee00f962db1b40c8222a1b8e2bc7d990dc"
+  },
+  {
+    "area": "software",
+    "route": "",
+    "source": "software/index.html",
+    "title": "Software · Start | f&t",
+    "sha256": "aa1da08442b97000fbd48ed4dced91f287a0c4c62ad1e4a5bd37b2357dbffd87"
+  },
+  {
+    "area": "software",
+    "route": "support.html",
+    "source": "software/support.html",
+    "title": "Software · Support | f&t",
+    "sha256": "17542b4ff6a5793b165cb60ecc0f48f25b0568aef00a591cd54b44c425f9800f"
+  }
+]

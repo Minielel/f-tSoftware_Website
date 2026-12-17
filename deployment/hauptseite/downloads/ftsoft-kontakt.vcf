@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:f&t Software GmbH
+ORG:f&t Software GmbH
+TEL;TYPE=WORK,VOICE:+495251688780
+EMAIL;TYPE=WORK:kontakt@ftsoft.de
+ADR;TYPE=WORK:;;Elsener Straße 3;Paderborn;;33102;Deutschland
+END:VCARD

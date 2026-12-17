@@ -1,0 +1,26 @@
+{
+  "hardware": {
+    "datenschutz.html": "impressum.html#datenschutz",
+    "anfrage-vorbereiten.html": "support.html#anfrage-vorbereiten",
+    "faq.html": "support.html#faq",
+    "kontakt.html": "start.html#kontakt",
+    "dokumentation.html": "support.html#dokumentation",
+    "downloads.html": "support.html#downloads",
+    "unternehmen.html": "start.html#unternehmen",
+    "leistungen.html": "start.html#leistungen",
+    "fernwartung.html": "support.html#fernwartung"
+  },
+  "software": {
+    "datenschutz.html": "impressum.html#datenschutz",
+    "archiv.html": "start.html#archiv",
+    "anfrage-vorbereiten.html": "support.html#anfrage-vorbereiten",
+    "faq.html": "support.html#faq",
+    "kontakt.html": "start.html#kontakt",
+    "dokumentation.html": "support.html#dokumentation",
+    "module.html": "start.html#module",
+    "downloads.html": "support.html#downloads",
+    "produkt.html": "start.html#produkt",
+    "unternehmen.html": "start.html#unternehmen",
+    "support-portal.html": "support.html#support-portal"
+  }
+}

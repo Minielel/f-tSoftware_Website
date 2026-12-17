@@ -1,0 +1,7 @@
+# Include inside each existing TLS server block after selecting the root.
+# Example main: server_name ftsoft.de; root /srv/www/ftsoft/hauptseite;
+# Example ERP: server_name manager-sql.de; root /srv/www/ftsoft/managersql;
+index index.html;
+error_page 404 /404.html;
+location / { try_files $uri $uri/ =404; }
+# Preserve any existing locations for external services before changing roots.

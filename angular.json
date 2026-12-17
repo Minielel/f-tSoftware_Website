@@ -1,0 +1,109 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "analytics": false
+  },
+  "projects": {
+    "hardware": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.hardware.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public",
+                "output": "/",
+                "ignore": [
+                  "downloads/software-supportcheckliste.txt"
+                ]
+              }
+            ],
+            "styles": [
+              "src/styles.css",
+              "src/angular-hosts.css",
+              "src/forms.css"
+            ],
+            "outputPath": "build/hardware",
+            "outputHashing": "all",
+            "optimization": true,
+            "budgets": [
+              {
+                "type": "initial",
+                "maximumWarning": "450kB",
+                "maximumError": "550kB"
+              },
+              {
+                "type": "anyComponentStyle",
+                "maximumError": "15kB"
+              }
+            ]
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "hardware:build"
+          }
+        }
+      }
+    },
+    "software": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.software.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public",
+                "output": "/",
+                "ignore": [
+                  "downloads/hardware-supportcheckliste.txt"
+                ]
+              }
+            ],
+            "styles": [
+              "src/styles.css",
+              "src/angular-hosts.css",
+              "src/forms.css"
+            ],
+            "outputPath": "build/software",
+            "outputHashing": "all",
+            "optimization": true,
+            "budgets": [
+              {
+                "type": "initial",
+                "maximumWarning": "450kB",
+                "maximumError": "550kB"
+              },
+              {
+                "type": "anyComponentStyle",
+                "maximumError": "15kB"
+              }
+            ]
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "buildTarget": "software:build"
+          }
+        }
+      }
+    }
+  }
+}

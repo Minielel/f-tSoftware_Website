@@ -1,0 +1,14 @@
+Hardware-Supportcheckliste | f&t Software GmbH
+
+Kontakt: support@ftsoft.de
+Zentrale: 05251 68878-0
+
+1. Name, Unternehmen / Praxis und Rückrufmöglichkeit
+2. Gerät, System, Modell und betroffener Arbeitsplatz
+3. Ausgeführter Arbeitsschritt und erwartetes Ergebnis
+4. Wortlaut der Fehlermeldung und Zeitpunkt
+5. Anzahl betroffener Arbeitsplätze
+6. Vorausgegangene Änderungen und bereits geprüfte Punkte
+
+Bitte keine Passwörter oder Patientendaten übermitteln.
+Bei Screenshots nur die für die Anfrage erforderlichen Informationen aufnehmen.
